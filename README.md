@@ -1,7 +1,7 @@
 # 🧑‍💻 ALEJO FALCONE
 
 **_I'm a software_ ~~developer~~ _lover_ 🫀**
-- 🎓 I finished my Associate's degree in [information systems at UTN](https://extensionfra.com.ar/courses/tecnicatura-en-programacion-ingreso/) and I'm now pursuing a Bachelor's degree in information systems.
+- 🎓 I finished my Associate's degree in [information systems at UTN](https://extensionfra.com.ar/courses/tecnicatura-en-programacion-ingreso/) and I'm now pursuing a Bachelor's degree in information systems at UNLA.
 - 🤖 I'm learning to build AI applications with LLMs, RAG and LangGraph.
 - 💻 I'm always seeking ways to enhance my skills.
 - 💡 I put into practice the concepts learned by working on various personal projects.
