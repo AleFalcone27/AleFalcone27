@@ -1,7 +1,7 @@
 # 🧑‍💻 ALEJO FALCONE
 
 **_I'm a software_ ~~developer~~ _lover_ 🫀**
-- 🎓 I finished my Associate's degree in [information systems at UTN](https://extensionfra.com.ar/courses/tecnicatura-en-programacion-ingreso/) and I'm now pursuing a Bachelor's degree in information systems at UNLA.
+- 🎓 I finished my Associate's degree in information systems at UTN and I'm now pursuing a Bachelor's degree in information systems at UNLA.
 - 🤖 I'm learning to build AI applications with LLMs, RAG and LangGraph.
 - 💻 I'm always seeking ways to enhance my skills.
 - 💡 I put into practice the concepts learned by working on various personal projects.
@@ -76,28 +76,6 @@
 </div>
 
 ---
-
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=AleFalcone27&layout=compact&langs_count=8&card_width=360&theme=jolly"/>
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=AleFalcone27&theme=jolly"/>
-</a>
-
----
-
-
-
-
-
-	
-
-
-
-
-
-
-
 
 ![Hitcount](https://komarev.com/ghpvc/?username=AleFalcone27&color=57bcd9)
 
