@@ -73,6 +73,42 @@
     <img alt="Arduino" style="max-width: 100%; padding-top: 4px; "  src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" />
 </span>
 
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="TypeScript" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="Angular" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt=".NET" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="Docker" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="GitHub" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="GitLab" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="LangChain" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="LangGraph" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+</span>
+
+<span style="display: inline-block; margin-right: 10px;">
+    <img alt="Hugging Face" style="max-width: 100%; padding-top: 4px;" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+</span>
+
 </div>
 
 ---
